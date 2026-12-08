@@ -1,5 +1,3 @@
-"""Wasserstein-based tests of Gaussianity and isotropy for Pantheon+SH0ES
-Hubble residuals. Used by `anisotropy_wasserstein_tests.ipynb`."""
 from pathlib import Path
 from urllib.request import urlretrieve
 
